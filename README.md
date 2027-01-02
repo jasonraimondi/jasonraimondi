@@ -7,7 +7,7 @@
 #### 👨‍💻 Some of my latest contributions
 
 
-- [jasonraimondi/dotfiles](https://github.com/jasonraimondi/dotfiles) - macOS and Linux dotfiles. Maintaining your machines config in git is :fire:. Using Home Manager to link the dotfiles and pin the command-line tools is :fire::fire:. Utilizing Nix, Brew (macOS only), Prezto, and Mise. Agent skills and AI tool config live under skills/. _(1 day ago)_
+- [jasonraimondi/dotfiles](https://github.com/jasonraimondi/dotfiles) - macOS and Linux dotfiles. Maintaining your machines config in git is :fire:. Using Home Manager to link the dotfiles and pin the command-line tools is :fire::fire:. Utilizing Nix, Brew (macOS only), Prezto, and Mise. Agent skills and AI tool config live under skills/. _(today)_
 - [jasonraimondi/agent-pages](https://github.com/jasonraimondi/agent-pages) - Local pages where coding agents put briefs and questions in front of you _(1 day ago)_
 - [jasonraimondi/board-games](https://github.com/jasonraimondi/board-games) - A collection of games for the board.fun device _(1 day ago)_
 - [jasonraimondi/skills](https://github.com/jasonraimondi/skills) - Moved to jasonraimondi/dotfiles under skills/ _(1 month ago)_
